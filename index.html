@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kids Club — 21st Century Preschool &amp; Daycare | Old Panvel</title>
+  <meta name="description" content="Kids Club is a 21st century Preschool and Daycare in Old Panvel offering Play Group, Nursery, Jr. Kg, Sr. Kg., and Daycare for fearless, independent young learners." />
+  <link rel="icon" type="image/png" href="media/mascot.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div id="announcement-bar" class="announcement-bar" role="region" aria-label="Admissions announcement">
+    <div class="container announcement-inner">
+      <span id="announcement-text">Admissions Open • Play Group, Nursery, Jr. Kg, Sr. Kg &amp; Daycare in Old Panvel</span>
+      <a href="#contact" id="announcement-cta" class="announcement-link">Schedule a Visit →</a>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-lockup" aria-label="Kids Club Home">
+        <img id="nav-logo" src="media/logo.png" alt="Kids Club logo" class="brand-logo" />
+        <span id="nav-tagline" class="brand-tagline">21st century Preschool and Daycare</span>
+      </a>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary navigation">
+        <a href="#programs">Programs</a>
+        <a id="nav-gallery-link" href="#gallery" hidden>Gallery</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Admissions Open</a>
+      </nav>
+
+      <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span id="hero-badge" class="pill-badge">21st Century Preschool &amp; Daycare • Old Panvel</span>
+          <h1 id="hero-headline">We don’t do glorified babysitting.</h1>
+          <p id="hero-subheadline" class="hero-subheadline">
+            Looking for a routine drop-off? Keep scrolling. Want a fearless, independent child? Let’s talk.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" id="hero-primary-cta" class="btn btn-primary">Book a School Tour</a>
+            <a href="#programs" id="hero-secondary-cta" class="btn btn-secondary">Explore Programs</a>
+          </div>
+
+          <ul id="hero-highlights" class="hero-highlights" aria-label="Key school strengths"></ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img id="hero-image" src="media/hero-indian-kids.jpg" alt="Indian preschool children in Kids Club red uniform engaged in hands-on learning" />
+          </div>
+          <div class="mascot-floating-card">
+            <img id="hero-mascot" src="media/mascot.png" alt="Kids Club lion cub mascot" class="mascot-avatar" />
+            <div>
+              <strong id="hero-school-name">Kids Club</strong>
+              <p id="hero-mascot-caption">Meet Avi, our fearless little explorer!</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <span id="programs-eyebrow" class="section-eyebrow">Our Programs</span>
+          <h2 id="programs-title">Designed for curious minds at every stage</h2>
+          <p id="programs-subtitle" class="section-subtitle"></p>
+        </div>
+        <div id="programs-grid" class="programs-grid"></div>
+      </div>
+    </section>
+
+    <!-- Photo & Video Gallery (hidden when gallery.enabled is false) -->
+    <section id="gallery" class="section" hidden>
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span id="gallery-eyebrow" class="section-eyebrow">Life at Kids Club</span>
+            <h2 id="gallery-title">Moments of joy, grit, and discovery</h2>
+            <p id="gallery-subtitle" class="section-subtitle"></p>
+          </div>
+          <div id="gallery-filters" class="gallery-filters" role="group" aria-label="Filter gallery">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="image">Photos</button>
+            <button type="button" class="filter-btn" data-filter="video">Videos</button>
+          </div>
+        </div>
+        <div id="gallery-grid" class="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- About & Teachers -->
+    <section id="about" class="section section-tinted">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-story">
+            <span id="about-eyebrow" class="section-eyebrow">Why Kids Club</span>
+            <h2 id="about-title">Raising fearless, independent thinkers—not passive listeners</h2>
+            <div id="about-paragraphs" class="about-paragraphs"></div>
+          </div>
+          <div id="about-pillars" class="pillars-grid"></div>
+        </div>
+
+        <div class="teachers-block">
+          <h3 id="teachers-title" class="teachers-heading">The Caring Team Behind Every Smile</h3>
+          <div id="teachers-grid" class="teachers-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parent Video Testimonials (Whole Truth style) -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="reviews-header">
+          <span id="testimonials-eyebrow" class="section-eyebrow">Parent Voices</span>
+          <h2 class="reviews-heading">
+            <span id="testimonials-title-lead">Real parents.</span>
+            <span id="testimonials-title-highlight" class="reviews-highlight">Real reviews.</span>
+            <span id="testimonials-title-note" class="reviews-note">Not scripted 😊</span>
+          </h2>
+          <p id="testimonials-subtitle" class="section-subtitle"></p>
+        </div>
+        <div id="testimonials-grid" class="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section section-tinted">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span id="faq-eyebrow" class="section-eyebrow">Quick Answers</span>
+          <h2 id="faq-title">Questions parents often ask</h2>
+        </div>
+        <div id="faq-list" class="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- Admissions Inquiry & Contact -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div class="inquiry-card">
+          <div class="inquiry-header">
+            <img id="contact-mascot" src="media/mascot.png" alt="Kids Club Mascot" class="inquiry-mascot" />
+            <div>
+              <span class="section-eyebrow">Admissions &amp; School Tours</span>
+              <h2>Let’s talk about your child</h2>
+              <p>Book a personal campus tour at Old Panvel. Your inquiry opens directly in WhatsApp or Email—no spam, no third-party data sharing.</p>
+            </div>
+          </div>
+
+          <form id="inquiry-form" class="inquiry-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="parent-name">Parent’s Name *</label>
+                <input id="parent-name" name="parentName" type="text" placeholder="e.g. Priya Sharma" required />
+              </div>
+              <div class="form-field">
+                <label for="parent-phone">Phone / WhatsApp *</label>
+                <input id="parent-phone" name="parentPhone" type="tel" placeholder="e.g. 98XXXXXXXX" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="child-name">Child’s Name &amp; Age *</label>
+                <input id="child-name" name="childName" type="text" placeholder="e.g. Aarav, 3 yrs" required />
+              </div>
+              <div class="form-field">
+                <label for="program-select">Program Interested In</label>
+                <select id="program-select" name="program">
+                  <option value="Play Group">Play Group (1.5 – 2.5 yrs)</option>
+                  <option value="Nursery">Nursery (2.5 – 3.5 yrs)</option>
+                  <option value="Jr. Kg">Jr. Kg (3.5 – 4.5 yrs)</option>
+                  <option value="Sr. Kg.">Sr. Kg. (4.5 – 5.5 yrs)</option>
+                  <option value="Daycare">Daycare (1.5 – 10 yrs)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="inquiry-message">Questions or Preferred Visit Time</label>
+              <textarea id="inquiry-message" name="message" rows="3" placeholder="e.g. Would like to visit on Saturday morning around 10:30 AM."></textarea>
+            </div>
+
+            <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-whatsapp">Send via WhatsApp</button>
+              <button type="button" id="email-submit-btn" class="btn btn-secondary">Send via Email</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-info-card">
+          <h3>Visit Kids Club</h3>
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-label">Address</span>
+              <p id="contact-address">1st floor, Nisarg Heights, above Medicity Chemist, Swami Nityanand Road, Old Panvel - 410206</p>
+              <a id="contact-map-link" href="#" target="_blank" rel="noopener noreferrer" class="text-link">Open in Google Maps →</a>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Phone &amp; WhatsApp</span>
+              <p><a id="contact-phone-link" href="tel:+919820362922">+91 98203 62922</a></p>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <p><a id="contact-email-link" href="mailto:kidsclubpanvel@gmail.com">kidsclubpanvel@gmail.com</a></p>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-label">School Hours</span>
+              <p id="contact-hours">Monday – Saturday • 8:30 AM – 6:30 PM</p>
+            </div>
+          </div>
+
+          <div class="map-frame-wrap">
+            <iframe
+              id="contact-map-iframe"
+              title="Kids Club Old Panvel Location Map"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img id="footer-logo" src="media/logo.png" alt="Kids Club" class="footer-logo" />
+        <p id="footer-tagline">21st century Preschool and Daycare • Old Panvel</p>
+      </div>
+      <div class="footer-links">
+        <a href="#programs">Programs</a>
+        <a id="footer-gallery-link" href="#gallery" hidden>Gallery</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Reviews</a>
+        <a href="#contact">Contact</a>
+        <button type="button" id="open-privacy-btn" class="footer-link-btn">Privacy Policy</button>
+      </div>
+      <p id="footer-copy" class="footer-copy">© 2026 Kids Club, Old Panvel. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div id="lightbox-modal" class="modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="modal-backdrop" data-close-modal="lightbox"></div>
+    <div class="modal-panel lightbox-panel">
+      <button type="button" class="modal-close" id="close-lightbox-btn" aria-label="Close media viewer">×</button>
+      <div id="lightbox-media" class="lightbox-media"></div>
+      <div class="lightbox-caption">
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-desc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal (important for Google Business & Meta Pixel compliance) -->
+  <div id="privacy-modal" class="modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+    <div class="modal-backdrop" data-close-modal="privacy"></div>
+    <div class="modal-panel privacy-panel">
+      <button type="button" class="modal-close" id="close-privacy-btn" aria-label="Close privacy policy">×</button>
+      <h2 id="privacy-title">Privacy Policy — Kids Club</h2>
+      <p>Kids Club respects the privacy of parents, guardians, and visitors.</p>
+      <ul>
+        <li><strong>No On-Site Data Storage:</strong> This website is a static informational site. Inquiry details entered in the tour form are sent directly by you via WhatsApp or your email app and are not stored in any website database.</li>
+        <li><strong>Analytics &amp; Advertising:</strong> When enabled by the school, standard Meta Pixel or Google Tag cookies may be used solely to measure ad effectiveness and admissions inquiries.</li>
+        <li><strong>Contact:</strong> For any questions, reach us at <span id="privacy-email">kidsclubpanvel@gmail.com</span> or call <span id="privacy-phone">+91 98203 62922</span>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

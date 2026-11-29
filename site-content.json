@@ -1,0 +1,213 @@
+{
+  "_howToEdit": "Update text, photos, videos, or IDs below. Keep quotes and commas intact, or simply ask the AI to update this file for you!",
+  "school": {
+    "name": "Kids Club",
+    "tagline": "21st century Preschool and Daycare",
+    "logo": "media/logo.png",
+    "mascot": "media/mascot.png",
+    "phoneDisplay": "+91 98203 62922",
+    "phoneRaw": "+919820362922",
+    "whatsappNumber": "919820362922",
+    "email": "kidsclubpanvel@gmail.com",
+    "address": "1st floor, Nisarg Heights, above Medicity Chemist, Swami Nityanand Road, Old Panvel - 410206",
+    "mapEmbedQuery": "Kids Club Preschool, Nisarg Heights, Swami Nityanand Road, Old Panvel, 410206",
+    "mapLink": "https://share.google/mXAeKJrjQlx9wg1QM",
+    "hours": "Monday – Saturday • 8:30 AM – 6:30 PM",
+    "copyrightYear": "2026"
+  },
+  "analytics": {
+    "_note": "Paste your Meta Pixel ID (e.g. '123456789012345') or Google Tag ID (e.g. 'G-XXXXXXXXXX' or 'AW-XXXXXXXXX') below. Leave empty to disable.",
+    "metaPixelId": "",
+    "googleTagId": ""
+  },
+  "announcementBanner": {
+    "enabled": true,
+    "text": "Admissions Open • Play Group, Nursery, Jr. Kg, Sr. Kg & Daycare in Old Panvel",
+    "ctaLabel": "Schedule a Visit"
+  },
+  "hero": {
+    "badge": "21st Century Preschool & Daycare • Old Panvel",
+    "headline": "We don’t do glorified babysitting.",
+    "subheadline": "Looking for a routine drop-off? Keep scrolling. Want a fearless, independent child? Let’s talk.",
+    "primaryCta": "Book a School Tour",
+    "secondaryCta": "Explore Programs",
+    "heroImage": "media/hero-indian-kids.jpg",
+    "heroImageAlt": "Indian preschool children in Kids Club red uniform engaged in hands-on learning",
+    "mascotCaption": "Meet Avi, our fearless little explorer!",
+    "highlights": [
+      { "icon": "compass", "text": "21st Century Life Skills" },
+      { "icon": "shield", "text": "Safe, Loving Campus" },
+      { "icon": "sparkles", "text": "Confidence & Independence" }
+    ]
+  },
+  "programs": {
+    "eyebrow": "Our Programs",
+    "title": "Designed for curious minds at every stage",
+    "subtitle": "From first social steps to primary-school readiness and warm, structured daycare—every day builds real-world confidence.",
+    "items": [
+      {
+        "name": "Play Group",
+        "age": "1.5 – 2.5 Years",
+        "accent": "coral",
+        "badge": "First Steps",
+        "description": "Gentle separation, sensory discovery, music, and joyful movement that turn curiosity into early confidence.",
+        "points": ["Sensory & fine-motor play", "Storytelling & rhythm circle", "Warm, patient settling-in"]
+      },
+      {
+        "name": "Nursery",
+        "age": "2.5 – 3.5 Years",
+        "accent": "gold",
+        "badge": "Explore & Speak",
+        "description": "Language explosion, hands-on Montessori exploration, and social skills that help children express themselves fearlessly.",
+        "points": ["Phonics & rich vocabulary", "Practical life independence", "Creative art & messy play"]
+      },
+      {
+        "name": "Jr. Kg",
+        "age": "3.5 – 4.5 Years",
+        "accent": "emerald",
+        "badge": "Think & Question",
+        "description": "Early numeracy, logical thinking, and collaborative projects where kids ask 'why' and discover answers themselves.",
+        "points": ["Foundational math & logic", "Reading readiness & expression", "Teamwork & problem solving"]
+      },
+      {
+        "name": "Sr. Kg.",
+        "age": "4.5 – 5.5 Years",
+        "accent": "sky",
+        "badge": "School Ready",
+        "description": "Academic fluency paired with public speaking, emotional resilience, and independent habits for seamless primary school transition.",
+        "points": ["Fluent reading & writing", "Stage confidence & leadership", "Critical thinking projects"]
+      },
+      {
+        "name": "Daycare",
+        "age": "1.5 – 10 Years",
+        "accent": "plum",
+        "badge": "Extended Care",
+        "description": "A safe, structured second home for working parents—with guided homework, nutritious routines, rest, and creative play.",
+        "points": ["Flexible full & half-day slots", "Guided reading & craft time", "CCTV-monitored caring environment"]
+      }
+    ]
+  },
+  "gallery": {
+    "enabled": false,
+    "eyebrow": "Life at Kids Club",
+    "title": "Moments of joy, grit, and discovery",
+    "subtitle": "Take a peek inside our classrooms, art corners, and celebrations. Click any photo or video to view it larger.",
+    "items": [
+      {
+        "type": "image",
+        "src": "media/gallery-sensory-play.jpg",
+        "title": "Hands-On Sensory Lab",
+        "category": "Learning",
+        "caption": "Building focus, coordination, and problem-solving through tactile wooden materials."
+      },
+      {
+        "type": "image",
+        "src": "media/gallery-art-studio.jpg",
+        "title": "Little Creators Studio",
+        "category": "Creativity",
+        "caption": "Self-expression through painting, crafts, and guided imagination."
+      },
+      {
+        "type": "image",
+        "src": "media/gallery-story-circle.jpg",
+        "title": "Morning Story Circle",
+        "category": "Language",
+        "caption": "Listening, questioning, and building fearless communication skills."
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Why Kids Club",
+    "title": "Raising fearless, independent thinkers—not passive listeners",
+    "paragraphs": [
+      "At Kids Club in Old Panvel, we believe early childhood isn't about keeping kids busy until pickup time. Every activity is intentionally designed to spark curiosity, build emotional resilience, and teach children how to think, speak up, and do things for themselves.",
+      "With small batch sizes, trained educators, and transparent parent communication, your child gets the warmth of a second home paired with the rigour of a true 21st-century learning environment."
+    ],
+    "pillars": [
+      {
+        "title": "Independence First",
+        "text": "Children learn practical life habits, decision-making, and self-help skills from day one."
+      },
+      {
+        "title": "21st Century Skills",
+        "text": "Communication, collaboration, creativity, and critical thinking woven into play."
+      },
+      {
+        "title": "Safe & Transparent",
+        "text": "Child-safe campus at Nisarg Heights with attentive supervision and regular parent updates."
+      },
+      {
+        "title": "Personal Attention",
+        "text": "Every child is noticed, encouraged, and guided at their own confident pace."
+      }
+    ],
+    "teachersTitle": "The Caring Team Behind Every Smile",
+    "teachers": [
+      {
+        "name": "Founder & Principal",
+        "role": "Early Childhood Educator",
+        "bio": "Passionate about nurturing confident, curious, and kind young learners in Old Panvel.",
+        "accent": "coral"
+      },
+      {
+        "name": "Lead Preschool Teachers",
+        "role": "Montessori & Play-Way Mentors",
+        "bio": "Warm, trained educators who turn every classroom moment into joyful discovery.",
+        "accent": "emerald"
+      },
+      {
+        "name": "Daycare Caregivers",
+        "role": "Safety & Routine Specialists",
+        "bio": "Dedicated support staff ensuring hygiene, comfort, and attentive care all day.",
+        "accent": "sky"
+      }
+    ]
+  },
+  "testimonials": {
+    "eyebrow": "Parent Voices",
+    "titleLead": "Real parents.",
+    "titleHighlight": "Real reviews.",
+    "titleNote": "Not scripted",
+    "subtitle": "Hear directly from Old Panvel parents about how their children grew more confident and independent at Kids Club.",
+    "items": [
+      {
+        "quote": "Kids Club is like a second home for my child. I know he is safe, loved and well cared for.",
+        "author": "Pooja",
+        "detail": "Kids Club Daycare Parent",
+        "poster": "",
+        "videoSrc": "https://youtube.com/shorts/MVks1VEhLDc?feature=share",
+        "accent": "emerald"
+      },
+      {
+        "quote": "They genuinely prioritise a child’s growth and readiness rather than treating education as a business.",
+        "author": "Nikhil — Ved's Father",
+        "detail": "Kids Club Parent",
+        "poster": "",
+        "videoSrc": "https://youtube.com/shorts/_WR6MBUOcB0",
+        "accent": "emerald"
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Quick Answers",
+    "title": "Questions parents often ask",
+    "items": [
+      {
+        "q": "What age groups do you accept?",
+        "a": "We welcome children from 1.5 years onwards across Play Group (1.5–2.5 yrs), Nursery (2.5–3.5 yrs), Jr. Kg (3.5–4.5 yrs), Sr. Kg. (4.5–5.5 yrs), and Daycare (1.5–10 yrs)."
+      },
+      {
+        "q": "Can we visit the campus before enrolling?",
+        "a": "Yes! We encourage parents to visit Nisarg Heights in Old Panvel, meet our teachers, and see the classrooms in action. Use the tour booking form below or WhatsApp us on +91 98203 62922."
+      },
+      {
+        "q": "How do you keep children safe?",
+        "a": "Our campus features child-safe furniture, secure entry/exit protocols, strict hygiene routines, and attentive teacher-to-child supervision throughout preschool and daycare hours."
+      },
+      {
+        "q": "How do working parents use the Daycare program?",
+        "a": "Our Daycare offers flexible half-day and full-day timings with structured rest, meal support, homework guidance, and engaging afternoon activities."
+      }
+    ]
+  }
+}
