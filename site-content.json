@@ -18,7 +18,7 @@
   "analytics": {
     "_note": "Paste your Meta Pixel ID (e.g. '123456789012345') or Google Tag ID (e.g. 'G-XXXXXXXXXX' or 'AW-XXXXXXXXX') below. Leave empty to disable.",
     "metaPixelId": "1486902799503735",
-    "googleTagId": ""
+    "googleTagId": "AW-18268814204"
   },
   "announcementBanner": {
     "enabled": true,
