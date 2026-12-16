@@ -90,7 +90,7 @@ Every push to `main` automatically deploys the updated static site and applies `
 
 ## Built By
 
-**Krish Dedhia** — architected, directed, and shipped for Kids Club (Old Panvel) using **Google Antigravity** (AI coding assistant and image generation).
+**Krish Dedhia** ([GitHub: @krishdedhia05-dev](https://github.com/krishdedhia05-dev)) — architected, directed, and shipped for Kids Club (Old Panvel) using **Google Antigravity** (AI coding assistant and image generation).
 
 - Defined the static, zero-backend security architecture to resolve Google Business/Ads compliance concerns.
 - Directed the visual system, brand asset integration (wordmark, mascot, uniform hero imagery), section flow, and parent video review layout.
