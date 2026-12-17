@@ -377,6 +377,16 @@
     });
   }
 
+  function extractInstagramHandle(url) {
+    try {
+      const parsed = new URL(url);
+      const seg = parsed.pathname.split("/").filter(Boolean)[0];
+      return seg ? "@" + seg.replace(/^@/, "") : "";
+    } catch (_) {
+      return "";
+    }
+  }
+
   function renderContact(school) {
     if (!school) return;
     setText("contact-address", school.address);
@@ -397,6 +407,36 @@
       $("contact-email-link").textContent = school.email || "kidsclubpanvel@gmail.com";
       $("contact-email-link").addEventListener("click", () => trackEvent("Contact", { method: "email" }));
     }
+
+    const rawIg = (school.instagramUrl || "").trim();
+    const igUrl = /^https?:\/\//i.test(rawIg) ? rawIg : "";
+    const igHandle = igUrl ? extractInstagramHandle(igUrl) : "";
+    const igLabelSuffix = igHandle ? ` (${igHandle})` : "";
+    const schoolName = school.name || "Kids Club";
+
+    if ($("contact-instagram-item")) $("contact-instagram-item").hidden = !igUrl;
+    if ($("reviews-instagram-wrap")) $("reviews-instagram-wrap").hidden = !igUrl;
+    if ($("footer-instagram-link")) $("footer-instagram-link").hidden = !igUrl;
+
+    if (igUrl) {
+      if (igHandle) {
+        setText("contact-instagram-handle", igHandle);
+        setText("reviews-instagram-handle", igHandle);
+      }
+      const igLinks = [
+        { id: "contact-instagram-link", label: `Follow ${schoolName} on Instagram${igLabelSuffix}` },
+        { id: "footer-instagram-link", label: `Follow ${schoolName} on Instagram${igLabelSuffix}` },
+        { id: "reviews-instagram-link", label: `See daily moments on Instagram${igLabelSuffix}` }
+      ];
+      igLinks.forEach(({ id, label }) => {
+        const el = $(id);
+        if (!el) return;
+        el.href = igUrl;
+        el.setAttribute("aria-label", label);
+        el.addEventListener("click", () => trackEvent("Contact", { method: "instagram" }));
+      });
+    }
+
     if ($("contact-map-iframe") && school.mapEmbedQuery) {
       $("contact-map-iframe").src =
         "https://www.google.com/maps?q=" + encodeURIComponent(school.mapEmbedQuery) + "&output=embed";

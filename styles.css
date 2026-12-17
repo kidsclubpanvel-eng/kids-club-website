@@ -768,6 +768,52 @@ a {
   color: var(--ink-muted);
 }
 
+.instagram-icon {
+  flex-shrink: 0;
+  display: block;
+}
+
+.reviews-instagram-wrap {
+  margin-top: 1.75rem;
+  text-align: center;
+}
+
+.reviews-instagram-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1.05rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.reviews-instagram-link .instagram-icon {
+  color: #c13584;
+}
+
+.reviews-instagram-link strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.reviews-instagram-link:hover {
+  color: #c13584;
+  border-color: #e4b6cf;
+  transform: translateY(-1px);
+}
+
+.reviews-instagram-link:hover strong {
+  color: #c13584;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 @media (max-width: 1020px) {
   .reviews-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -926,6 +972,25 @@ a {
   font-weight: 600;
 }
 
+.contact-instagram-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--ink);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.contact-instagram-link .instagram-icon {
+  color: #c13584;
+}
+
+.contact-instagram-link:hover {
+  color: #c13584;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .text-link {
   display: inline-block;
   margin-top: 0.25rem;
@@ -997,6 +1062,23 @@ a {
   padding: 0;
   cursor: pointer;
   font-family: inherit;
+}
+
+.footer-links .footer-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+
+.footer-links .footer-social-link[hidden] {
+  display: none;
+}
+
+.footer-links .footer-social-link:hover {
+  color: #ffd166;
+  transform: translateY(-1px);
 }
 
 /* Modals */
