@@ -1000,6 +1000,18 @@ a {
   text-decoration: none;
 }
 
+.text-link:hover {
+  text-decoration: underline;
+}
+
+.contact-whatsapp-link {
+  color: var(--whatsapp);
+}
+
+.contact-whatsapp-link[hidden] {
+  display: none;
+}
+
 .map-frame-wrap {
   border-radius: var(--radius-md);
   overflow: hidden;
@@ -1079,6 +1091,75 @@ a {
 .footer-links .footer-social-link:hover {
   color: #ffd166;
   transform: translateY(-1px);
+}
+
+/* Floating WhatsApp Button */
+.whatsapp-float {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  text-decoration: none;
+}
+
+.whatsapp-float[hidden] {
+  display: none;
+}
+
+.whatsapp-float-circle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--whatsapp);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 10px 24px rgba(24, 140, 73, 0.35);
+  transition: background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.whatsapp-icon {
+  display: block;
+}
+
+.whatsapp-float-label {
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  box-shadow: var(--shadow-card);
+  white-space: nowrap;
+  opacity: 0;
+  transform: translateX(6px);
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.whatsapp-float:hover .whatsapp-float-circle,
+.whatsapp-float:focus-visible .whatsapp-float-circle {
+  background: #13743c;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(24, 140, 73, 0.42);
+}
+
+.whatsapp-float:hover .whatsapp-float-label,
+.whatsapp-float:focus-visible .whatsapp-float-label {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.whatsapp-float:focus-visible {
+  outline: none;
+}
+
+.whatsapp-float:focus-visible .whatsapp-float-circle {
+  outline: 3px solid var(--sky);
+  outline-offset: 3px;
 }
 
 /* Modals */
@@ -1196,5 +1277,23 @@ a {
   .pillars-grid,
   .form-row {
     grid-template-columns: 1fr;
+  }
+
+  .whatsapp-float {
+    right: 1rem;
+    bottom: 1rem;
+  }
+
+  .whatsapp-float-circle {
+    width: 52px;
+    height: 52px;
+  }
+
+  .whatsapp-float-label {
+    display: none;
+  }
+
+  .site-footer {
+    padding-bottom: 5rem;
   }
 }

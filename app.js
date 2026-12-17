@@ -402,6 +402,31 @@
       $("contact-phone-link").textContent = school.phoneDisplay || "+91 98203 62922";
       $("contact-phone-link").addEventListener("click", () => trackEvent("Contact", { method: "phone" }));
     }
+
+    const waNumber = String(school.whatsappNumber || "").replace(/[^\d]/g, "");
+    const schoolName = school.name || "Kids Club";
+    const waGreeting = `Hello ${schoolName}! I'd like to know more about admissions and school tours.`;
+    const waUrl = waNumber ? `https://wa.me/${waNumber}?text=${encodeURIComponent(waGreeting)}` : "";
+    const waFloat = $("whatsapp-float");
+    const waContact = $("contact-whatsapp-link");
+
+    if (waFloat) {
+      waFloat.hidden = !waUrl;
+      if (waUrl) {
+        waFloat.href = waUrl;
+        waFloat.setAttribute("aria-label", `Chat with ${schoolName} on WhatsApp`);
+        waFloat.addEventListener("click", () => trackEvent("Contact", { method: "whatsapp_float" }));
+      }
+    }
+    if (waContact) {
+      waContact.hidden = !waUrl;
+      if (waUrl) {
+        waContact.href = waUrl;
+        waContact.setAttribute("aria-label", `Chat with ${schoolName} on WhatsApp`);
+        waContact.addEventListener("click", () => trackEvent("Contact", { method: "whatsapp" }));
+      }
+    }
+
     if ($("contact-email-link")) {
       $("contact-email-link").href = "mailto:" + (school.email || "kidsclubpanvel@gmail.com");
       $("contact-email-link").textContent = school.email || "kidsclubpanvel@gmail.com";
@@ -412,7 +437,6 @@
     const igUrl = /^https?:\/\//i.test(rawIg) ? rawIg : "";
     const igHandle = igUrl ? extractInstagramHandle(igUrl) : "";
     const igLabelSuffix = igHandle ? ` (${igHandle})` : "";
-    const schoolName = school.name || "Kids Club";
 
     if ($("contact-instagram-item")) $("contact-instagram-item").hidden = !igUrl;
     if ($("reviews-instagram-wrap")) $("reviews-instagram-wrap").hidden = !igUrl;
